@@ -234,6 +234,8 @@ await server.connect(transport);
 - [**mcp-server-replicate**](https://github.com/replicate/mcp-server) - Replicate AI models
 - [**mcp-server-langchain**](https://github.com/langchain-ai/mcp-server) - LangChain integration
 
+- [**SealedIn MCP**](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) - Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
+
 #### Databases & Storage
 
 - [**mcp-server-mongodb**](https://github.com/mongodb/mcp-server) - MongoDB operations
