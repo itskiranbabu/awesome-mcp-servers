@@ -225,6 +225,7 @@ await server.connect(transport);
 - [**mcp-server-terraform**](https://github.com/terraform-mcp/server) - Infrastructure as code
 - [**mcp-server-aws**](https://github.com/aws/mcp-server-aws) - AWS services integration
 - [**mcp-server-vercel**](https://github.com/vercel/mcp-server) - Vercel deployment
+- [**NeoMundi Measurement**](https://github.com/neomundi-io/neomundi-measurement-mcp) - Inspect a model response for measured signals, their sources, and reasons a signal is missing.
 
 #### AI & Machine Learning
 
